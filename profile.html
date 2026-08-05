@@ -6,7 +6,135 @@
     <title>Ahmed Abdullah</title>
 </head>
 <body id="top">
+<header>
+    <h1>Ahmed Abdullah</h1>
+    <p>Front-End Developer | UI/UX Designer | Tech Enthusiast</p>   
+</header>
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#registration">Registration</a></li>
+        <li><a href="company.html">Company</a></li>
+    </ul>
+</nav>
+<section id="about">
+    <h2>About Me</h2>
+    <img src="https://avatars.githubusercontent.com/u/60099089?v=4" alt="Ahmed Abdullah profile picture" width="200" height="200">
+    <p>Hello! I'm Ahmed Abdullah, a passionate front-end developer and UI/UX designer. I love creating beautiful and functional web applications that provide great user experiences.</p>
+    <audio controls>
+        <source src="Assets/keyboard.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+</section>
+<section id="skills">
+    <h2>Skills</h2>
+     <h3>Current skills</h3>
+    <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>React.js, Vue.js</li>
+        <li>Responsive Web Design</li>
+        <li>UI/UX Design Principles</li>
+        <li>Version Control (Git)</li>
+    </ul>
+ <h3>Learning Path</h3>
+<ol>
+  <li>Week 1 — HTML & CSS</li>
+  <li>Week 2 — JavaScript</li>
+  <li>Week 3 — Frameworks</li>
+  <li>Week 4 — Final project</li>
+</ol>
+</section>
+<section id="experience">
+    <h2>Experience</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Clart Development Agency</td>
+                <td>CEO & Founder</td>
+                <td>Jan 2020 - Present</td>
+            </tr>
+            <tr>
+                <td>CodeLine By Rihal</td>
+                <td>C# .Net Full Stack Developer</td>
+                <td>Apr 2026 - Present</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+<section id="registration">
+    <h2>Registration</h2>
+    <form action="submit_registration.php" method="POST">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120" required><br><br>
+        </fieldset>
 
-   
+        <fieldset>
+            <legend>Employment Information</legend>
+            <label for="HireDate">Hire Date:</label>
+            <input type="date" id="HireDate" name="HireDate"><br><br>
+
+            <label for="Employee Code">Employee Code:</label>
+        <fieldset>
+            <input type="text" id="Employee Code" name="Employee Code" pattern="[A-Za-z0-9]{6}" title="Please enter a 6-character alphanumeric code"><br><br>
+
+            <label for="Department">Department:</label>
+            <select id="Department" name="Department">
+                <option value="HR">HR</option>
+                <option value="IT">IT</option>
+                <option value="Finance">Finance</option>
+                <option value="Marketing">Marketing</option>
+            </select><br><br>
+
+            <label for="Employment Typer" >Employment Type:</label>
+            <input type="radio" id="Full-Time" name="Employment Type" value="Full-Time">
+            <label for="Full-Time">Full-Time</label>
+            <input type="radio" id="Part-Time" name="Employment Type" value="Part-Time">
+            <label for="Part-Time">Part-Time</label><br><br> 
+
+            <label for="Benefits" >Benefits:</label>
+            <input type="checkbox" id="Health Insurance" name="Benefits" value="Health Insurance">
+            <label for="Health Insurance">Health Insurance</label>
+            <input type="checkbox" id="Retirement Plan" name="Benefits" value="Retirement Plan">
+            <label for="Retirement Plan">Retirement Plan</label>
+
+            <label for="Bio" >Bio:</label>
+            <textarea id="Bio" name="Bio" rows="4" cols="50"></textarea><br><br>    
+
+            <label for="Resume" >Resume:</label>
+            <input type="file" id="Resume" name="Resume" accept=".pdf,.doc,.docx"><br><br>   
+
+            <label for="Employee Id" >Employee ID:</label>
+            <input type="text" id="Employee Id" name="Employee Id" readonly><br><br>  
+
+            <label for="Legacy Field" >Legacy Field:</label>
+            <input type="text" id="Legacy Field" name="Legacy Field" disabled placeholder="Legacy Field is disabled"><br><br>
+        </fieldset>
+
+        <button type="submit" onclick="alert('Form submitted successfully!')">Submit</button>
+        <button type="reset" onclick="alert('Form reset successfully!')">Reset</button>
+        </fieldset>
+    </form>
+</section>
+<footer>
+    <p>&copy; 2024 Ahmed Abdullah. All rights reserved.</p>
+</footer>
 </body>
 </html>
