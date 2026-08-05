@@ -15,7 +15,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="profile.html">Registration</a></li>
+        <li><a href="#registration">Registration</a></li>
         <li><a href="company.html">Company</a></li>
     </ul>
 </nav>
@@ -70,5 +70,68 @@
         </tbody>
     </table>
 </section>
+<section id="registration">
+    <h2>Registration</h2>
+    <form action="submit_registration.php" method="POST">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Employment Information</legend>
+            <label for="HireDate">Hire Date:</label>
+            <input type="date" id="HireDate" name="HireDate"><br><br>
+
+            <label for="Employee Code">Employee Code:</label>
+            <input type="text" id="Employee Code" name="Employee Code"><br><br>
+
+            <label for="Department">Department:</label>
+            <select id="Department" name="Department">
+                <option value="HR">HR</option>
+                <option value="IT">IT</option>
+                <option value="Finance">Finance</option>
+                <option value="Marketing">Marketing</option>
+            </select><br><br>
+
+            <label for="Employment Typer" >Employment Type:</label>
+            <input type="radio" id="Full-Time" name="Employment Type" value="Full-Time">
+            <label for="Full-Time">Full-Time</label>
+            <input type="radio" id="Part-Time" name="Employment Type" value="Part-Time">
+            <label for="Part-Time">Part-Time</label><br><br> 
+
+            <label for="Benefits" >Benefits:</label>
+            <input type="checkbox" id="Health Insurance" name="Benefits" value="Health Insurance">
+            <label for="Health Insurance">Health Insurance</label>
+            <input type="checkbox" id="Retirement Plan" name="Benefits" value="Retirement Plan">
+            <label for="Retirement Plan">Retirement Plan</label>
+
+            <label for="Bio" >Bio:</label>
+            <textarea id="Bio" name="Bio" rows="4" cols="50"></textarea><br><br>    
+
+            <label for="Resume" >Resume:</label>
+            <input type="file" id="Resume" name="Resume"><br><br>   
+
+            <label for="Employee Id" >Employee ID:</label>
+            <input type="text" id="Employee Id" name="Employee Id"><br><br>  
+
+            <label for="Legacy Field" >Legacy Field:</label>
+            <input type="text" id="Legacy Field" name="Legacy Field"><br><br>
+        </fieldset>
+
+        <button type="submit" onclick="alert('Form submitted successfully!')">Submit</button>
+        <button type="reset" onclick="alert('Form reset successfully!')">Reset</button>
+        </fieldset>
+
+        <input type="submit" value="Register">
+    </form>
 </body>
 </html>
