@@ -177,3 +177,26 @@ li {
 #feature article h3 {
     margin-top: 0;
 }
+
+/* --- Tables -------------------------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+}
+
+th, td {
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--line);
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--ink);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--surface-alt);
+}
