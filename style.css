@@ -344,3 +344,21 @@ button[type="reset"] {
 button[type="reset"]:hover {
     background-color: var(--ink);
 }
+
+/* --- Footer -------------------------------------- */
+footer {
+    padding: 1.75rem 1.5rem;
+    margin-top: 2rem;
+    background-color: var(--ink);
+    color: #b8c2cc;
+    text-align: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
+    color: #b8c2cc;
+}
+
+footer a {
+    color: #ffffff;
+}
