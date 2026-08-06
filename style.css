@@ -200,3 +200,53 @@ thead th {
 tbody tr:nth-child(even) {
     background-color: var(--surface-alt);
 }
+
+/* --- Blockquote ---------------------------------- */
+blockquote {
+    margin: 0;
+    padding: 1rem 1.25rem;
+    background-color: var(--surface-alt);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    font-style: italic;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+cite {
+    display: block;
+    margin-top: 0.6rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+}
+
+/* --- FAQ (definition list / details) ------------- */
+dt {
+    margin-top: 0.9rem;
+    font-weight: 600;
+}
+
+dd {
+    margin-left: 0;
+    color: var(--ink-soft);
+}
+
+details {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.6rem;
+    background-color: var(--surface-alt);
+    border-radius: var(--radius);
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+address {
+    margin-bottom: 1.25rem;
+    font-style: normal;
+    color: var(--ink-soft);
+}
