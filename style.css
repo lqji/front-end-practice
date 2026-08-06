@@ -159,3 +159,21 @@ ul, ol {
 li {
     margin-bottom: 0.35rem;
 }
+
+/* --- Feature cards ------------------------------- */
+#feature {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+#feature article {
+    padding: 1.25rem;
+    background-color: var(--surface-alt);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+#feature article h3 {
+    margin-top: 0;
+}
