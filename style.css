@@ -111,3 +111,51 @@ nav a:hover {
     background-color: var(--accent);
     color: #ffffff;
 }
+
+/* --- Sections ------------------------------------ */
+section,
+aside {
+    max-width: var(--max-width);
+    margin: 1.5rem auto;
+    padding: 1.75rem;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+/* --- Media --------------------------------------- */
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+}
+
+#about img {
+    float: left;
+    margin: 0 1.25rem 0.75rem 0;
+    border: 3px solid var(--accent);
+    border-radius: 50%;
+}
+
+#about::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+audio {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 0.5rem;
+}
+
+/* --- Lists --------------------------------------- */
+ul, ol {
+    padding-left: 1.5rem;
+    color: var(--ink-soft);
+}
+
+li {
+    margin-bottom: 0.35rem;
+}
