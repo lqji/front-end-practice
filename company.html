@@ -4,8 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clart</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
+    <header>
+        <h1>Clart</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#Testimonial">Testimonial</a></li>
+                <li><a href="#FAQ">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#feature">Company</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="hero">
+        <h2>Welcome to Our Company</h2>
+        <p>We are a leading provider of innovative solutions in the industry and we are committed to delivering exceptional value to our clients.</p>
+        <button onclick="window.location.href='#contact'">Get Started</button>
+    </section>
+    <section id="video">
+     <video autoplay muted loop>
+        <source src="company_video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>  
+    </section>
+<section id="feature">
+    <article>
+        <h3>Our Mission</h3>
+        <p>To revolutionize the industry with cutting-edge technology and unparalleled service.</p>
+    </article>
+    <article>
+        <h3>Our Vision</h3>
+        <p>To be the most trusted and innovative company in our field, setting new standards for excellence and customer satisfaction.</p>
+    </article> 
+    <article>
+        <h3>Our Values</h3>
+        <p>Integrity, Innovation, Customer Focus, and Excellence are at the core of everything we do.</p>
+    </article>
+</section>
 
+<section id="pricing">  
+    <table>
+        <thead>
+            <tr>
+                <th>Plan</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Basic</td>
+                <td>$9.99/month</td>
+            </tr>
+            <tr>
+                <td>Standard</td>
+                <td>$19.99/month</td>
+            </tr>
+            <tr>
+                <td>Premium</td>
+                <td>$29.99/month</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+<section id="team">
+    <h3>Our Team</h3>
+    <ul>
+        <li>Leaders
+            <ol>
+                <li>John Doe - CEO</li>
+                <li>Jane Smith - CTO</li>
+                <li>Bob Johnson - CFO</li>
+            </ol>
+        </li>
+        <li>Developers
+            <ol>
+                <li>Alice Brown - Frontend Developer</li>
+                <li>Charlie Davis - Backend Developer</li>
+                <li>Emily Wilson - Full Stack Developer</li>
+            </ol>
+        </li>
+        <li>Designers
+            <ol>
+                <li>Frank Miller - UI/UX Designer</li>
+                <li>Grace Lee - Graphic Designer</li>
+            </ol>
+        </li>
+    </ul>
+</section>
+<section id="Testimonial">  
+    <blockquote>
+        <p>"Clart has transformed the way we do business. Their innovative solutions and exceptional service have helped us achieve our goals faster than we ever imagined."</p>
+    </blockquote>
+    <cite>- The Honorable Malik Alkindi - CEO of Bareframe</cite>
+</section>
+<section id="FAQ">
+    <h3>Frequently Asked Questions</h3>
+    <dl>
+        <dt>What services do you offer?</dt>
+        <dd>We offer a wide range of services including software development, consulting, and digital marketing.</dd>
+        <dt>How can I get started?</dt>
+        <dd>You can get started by contacting us through our website or scheduling a consultation with one of our experts.</dd>
+        <dt>What is your pricing model?</dt>
+        <dd>We offer flexible pricing plans to suit different business needs. Please refer to our pricing section for more details.</dd>
+    </dl>
+</section>
+<section id="contact">
+    <h3>Contact Us</h3>
+    <form action="submit_form.php" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+    <footer>
+        <p>&copy; 2024 Clart. All rights reserved.</p>
+    </footer>
 </body>
 </html>
