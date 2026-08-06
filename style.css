@@ -362,3 +362,26 @@ footer p {
 footer a {
     color: #ffffff;
 }
+
+/* --- Small screens ------------------------------- */
+@media (max-width: 600px) {
+    header {
+        padding-top: 1.75rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    section,
+    aside {
+        margin: 1rem;
+        padding: 1.25rem;
+    }
+
+    #about img {
+        float: none;
+        display: block;
+        margin: 0 auto 1rem;
+    }
+}
